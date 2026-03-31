@@ -1,0 +1,761 @@
+query,question,count_groupby,count_nested,count_joins,count_unions
+"SELECT area FROM state WHERE state_name  =  ""new mexico"";",how big is new mexico,0,0,0,0
+"SELECT area FROM state WHERE state_name  =  ""new mexico"";",what is the area of new mexico,0,0,0,0
+"SELECT area FROM state WHERE state_name  =  ""new mexico"";",how large is new mexico,0,0,0,0
+"SELECT area FROM state WHERE state_name  =  ""new mexico"";",what is the area of the new mexico state,0,0,0,0
+"SELECT area FROM state WHERE state_name  =  ""new mexico"";",what is the size of new mexico,0,0,0,0
+"SELECT area FROM state WHERE state_name  =  ""new mexico"";",what is the area of new mexico in square kilometers,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many people live in california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many people reside in california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many residents live in california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how much population does california have,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",what are the population of california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",what is the population of california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many people are in the state of california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",what can you tell me about the population of california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many people are there in california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many citizens in california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many people stay in california,0,0,0,0
+"SELECT population FROM state WHERE state_name  =  ""california"";",how many citizens live in california,0,0,0,0
+"SELECT city_name FROM city WHERE state_name  =  ""texas"";",give me the cities in texas,0,0,0,0
+"SELECT city_name FROM city WHERE state_name  =  ""texas"";",tell me what cities are in texas,0,0,0,0
+"SELECT city_name FROM city WHERE state_name  =  ""texas"";",what cities are located in texas,0,0,0,0
+"SELECT city_name FROM city WHERE state_name  =  ""texas"";",what are the cities in texas,0,0,0,0
+"SELECT city_name FROM city WHERE state_name  =  ""texas"";",what cities in texas,0,0,0,0
+"SELECT city_name FROM city WHERE state_name  =  ""texas"";",give me the cities which are in texas,0,0,0,0
+"SELECT area FROM state WHERE capital  =  ""albany"";",what is the area of the state with the capital albany,0,0,0,0
+"SELECT lake_name FROM lake WHERE state_name  =  ""california"";",give me the lakes in california,0,0,0,0
+"SELECT lake_name FROM lake WHERE area  >  750 AND state_name  =  ""michigan"";",name the major lakes in michigan,0,0,0,0
+SELECT state_name FROM state;,what are the states,0,0,0,0
+SELECT state_name FROM state;,list the states,0,0,0,0
+SELECT state_name FROM state;,give me all the states of usa,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",which states do ohio river flow through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what states does the ohio river run through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what states border the ohio river,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",which states border the ohio river,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what states does the ohio run through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",where is the ohio river,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",which states does the ohio river run through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",which states does the ohio run through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",which states does the ohio river pass through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what are the states that the ohio run through,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",which state has the ohio river,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what states have rivers named ohio,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",through which states does the ohio flow,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what states are next to the ohio,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",through which states does the ohio run,0,0,0,0
+"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",what states does the ohio river go through,0,0,0,0
+"SELECT lowest_elevation FROM highlow WHERE state_name  =  ""pennsylvania"";",what is the lowest elevation in pennsylvania,0,0,0,0
+"SELECT highest_point  ,  state_name FROM highlow WHERE lowest_elevation  =  0;",what is the highest point in each state whose lowest point is sea level,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",how many rivers are in idaho,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",give me the number of rivers in idaho,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",how many rivers does idaho have,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",how many rivers are there in idaho,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",how many rivers run through idaho,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",how many rivers are found in idaho,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE traverse  =  ""idaho"";",how many rivers in idaho,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what states neighbor kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",which states border kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what states border kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",give me the states that border kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what state borders kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what states are next to kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what states surround kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",which state borders kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what are the neighboring states for kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",which states adjoin kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",states bordering kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",which state border kentucky,0,0,0,0
+"SELECT border FROM border_info WHERE state_name  =  ""kentucky"";",what is the adjacent state of kentucky,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",name all the rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what are all the rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what are the rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what rivers are in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what rivers are there in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what rivers run through illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what rivers flow through illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what river flows through illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what are the rivers in the state of illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",name the rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what are the rivers of illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",which rivers are in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",which rivers flow through illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what is the river that cross over illinois,0,0,0,0
+"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",what river runs through illinois,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what state is springfield in,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",where is springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",springfield is in what state,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what states have cities named springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",which states have cities named springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",which state is springfield in,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what states have a city named springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what state has the city springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what states have towns named springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what state is springfield located in,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",in which state is springfield,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",which state is the city springfield located in,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""springfield"";",what states in the united states have a city of springfield,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",how many people live in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",what is the population of boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",how many people lived in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",number of people in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",what is the population of boulder city,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",how big is the city of boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",population of boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",what is the population in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",people in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",how many people in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",how many inhabitants does boulder have,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",number of citizens in boulder,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""boulder"";",how many citizens in boulder,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE state_name  =  ""delaware"";",what is the highest elevation in delaware,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE state_name  =  ""delaware"";",how high is the highest point of delaware,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE state_name  =  ""delaware"";",how tall is the highest point in delaware,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE state_name  =  ""delaware"";",what is the highest point in delaware in meters,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE state_name  =  ""delaware"";",how high is the highest point in delaware,0,0,0,0
+"SELECT highest_point FROM highlow WHERE state_name  =  ""texas"";",where is the highest point in texas,0,0,0,0
+"SELECT highest_point FROM highlow WHERE state_name  =  ""texas"";",what is the highest point in texas,0,0,0,0
+"SELECT highest_point FROM highlow WHERE state_name  =  ""texas"";",what is the high point of texas,0,0,0,0
+"SELECT highest_point FROM highlow WHERE state_name  =  ""texas"";",what is the highest mountain in texas,0,0,0,0
+"SELECT highest_point FROM highlow WHERE state_name  =  ""texas"";",could you tell me what is the highest point in the state of texas,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE highest_point  =  ""guadalupe peak"";",how high is guadalupe peak,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE highest_point  =  ""guadalupe peak"";",how tall is guadalupe peak,0,0,0,0
+"SELECT highest_elevation FROM highlow WHERE highest_point  =  ""guadalupe peak"";",what is the maximum elevation of guadalupe peak,0,0,0,0
+SELECT MAX ( highest_elevation ) FROM highlow;,how high is the highest point in america,0,0,0,0
+SELECT MAX ( highest_elevation ) FROM highlow;,what is the highest elevation in the united states,0,0,0,0
+SELECT MAX ( highest_elevation ) FROM highlow;,what is the elevation of the highest point in the usa,0,0,0,0
+SELECT MAX ( highest_elevation ) FROM highlow;,what is the height of the highest point in the usa,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",how long is the rio grande river,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",what is the length of the rio grande river,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",what length is the rio grande,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",how long is the rio grande,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",how long is the rio grande river in miles,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",how long is rio grande,0,0,0,0
+"SELECT COUNT ( capital ) FROM state WHERE state_name  =  ""rhode island"";",how many capitals does rhode island have,0,0,0,0
+SELECT COUNT ( city_name ) FROM city;,how many cities are there in the united states,0,0,0,0
+SELECT COUNT ( city_name ) FROM city;,how many cities does the usa have,0,0,0,0
+SELECT COUNT ( city_name ) FROM city;,how many cities are there in the us,0,0,0,0
+SELECT COUNT ( city_name ) FROM city;,how many cities are there in usa,0,0,0,0
+SELECT COUNT ( city_name ) FROM city;,how many cities are there in us,0,0,0,0
+SELECT COUNT ( city_name ) FROM city WHERE population  >  150000;,how many major cities are there,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE river_name  =  ""colorado"";",how many colorado rivers are there,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE river_name  =  ""colorado"";",how many rivers are called colorado,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""seattle"" AND state_name  =  ""washington"";",what is the population of seattle washington,0,0,0,0
+"SELECT population FROM city WHERE city_name  =  ""seattle"" AND state_name  =  ""washington"";",how many people live in seattle washington,0,0,0,0
+SELECT SUM ( population ) FROM state;,how many people live in the united states,0,0,0,0
+SELECT SUM ( population ) FROM state;,what is the combined population of all 50 states,0,0,0,0
+SELECT COUNT ( state_name ) FROM state;,how many states are in the usa,0,0,0,0
+SELECT COUNT ( state_name ) FROM state;,how many states are there,0,0,0,0
+SELECT COUNT ( state_name ) FROM state;,how many states are there in the usa,0,0,0,0
+SELECT COUNT ( state_name ) FROM state;,how many states does usa have,0,0,0,0
+SELECT COUNT ( state_name ) FROM state;,how many states are in the united states,0,0,0,0
+SELECT COUNT ( state_name ) FROM state;,how many states are there in united states,0,0,0,0
+"SELECT COUNT ( border ) FROM border_info WHERE state_name  =  ""kentucky"";",how many states border kentucky,0,0,0,0
+"SELECT COUNT ( border ) FROM border_info WHERE state_name  =  ""kentucky"";",how many states does kentucky border,0,0,0,0
+"SELECT COUNT ( border ) FROM border_info WHERE state_name  =  ""kentucky"";",kentucky borders how many states,0,0,0,0
+"SELECT COUNT ( border ) FROM border_info WHERE state_name  =  ""kentucky"";",number of states bordering kentucky,0,0,0,0
+"SELECT COUNT ( border ) FROM border_info WHERE state_name  =  ""kentucky"";",what is the number of neighboring states for kentucky,0,0,0,0
+"SELECT river_name FROM river WHERE LENGTH  >  750 AND traverse  =  ""illinois"";",name the major rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE LENGTH  >  750 AND traverse  =  ""illinois"";",what are the major rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE LENGTH  >  750 AND traverse  =  ""illinois"";",what are major rivers in illinois,0,0,0,0
+"SELECT river_name FROM river WHERE LENGTH  >  750 AND traverse  =  ""illinois"";",what major rivers run through illinois,0,0,0,0
+"SELECT capital FROM state WHERE state_name  =  ""texas"";",what are the capital city in texas,0,0,0,0
+"SELECT capital FROM state WHERE state_name  =  ""texas"";",what is the capital of texas,0,0,0,0
+"SELECT capital FROM state WHERE state_name  =  ""texas"";",what is the capital of the texas state,0,0,0,0
+"SELECT capital FROM state WHERE state_name  =  ""texas"";",what is capital of texas,0,0,0,0
+"SELECT capital FROM state WHERE state_name  =  ""texas"";",what is the capital of the state texas,0,0,0,0
+"SELECT capital FROM state WHERE state_name  =  ""texas"";",can you tell me the capital of texas,0,0,0,0
+SELECT highest_point FROM highlow;,what are the highest points of all the states,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",what are the major cities in kansas,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",what are the major cities in the state of kansas,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",what major cities are located in kansas,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",show major cities in kansas,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",what are the names of the major cities in kansas,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",what are the major cities of kansas,0,0,0,0
+"SELECT city_name FROM city WHERE population  >  150000 AND state_name  =  ""kansas"";",what is the major cities in kansas,0,0,0,0
+SELECT city_name FROM city WHERE population  >  150000;,what are the major cities in the usa,0,0,0,0
+SELECT city_name FROM city WHERE population  >  150000;,what are the major cities of the united states,0,0,0,0
+SELECT city_name FROM city WHERE population  >  150000;,what are the major cities of the us,0,0,0,0
+SELECT density FROM state;,what are the population densities of each us state,0,0,0,0
+"SELECT population FROM city WHERE population  >  150000 AND state_name  =  ""wisconsin"";",what are the populations of the major cities of wisconsin,0,0,0,0
+"SELECT population FROM city WHERE population  >  150000 AND state_name  =  ""wisconsin"";",what are the populations of all the major cities in wisconsin,0,0,0,0
+"SELECT population FROM city WHERE population  >  150000 AND state_name  =  ""wisconsin"";",what is the population of the major cities in wisconsin,0,0,0,0
+SELECT SUM ( area ) FROM state;,what is the combined area of all 50 states,0,0,0,0
+SELECT SUM ( area ) FROM state;,what is the area of all the states combined,0,0,0,0
+SELECT SUM ( area ) FROM state;,how many square kilometers in the us,0,0,0,0
+SELECT SUM ( area ) FROM state;,what is the total area of the usa,0,0,0,0
+"SELECT density FROM state WHERE state_name  =  ""wyoming"";",what is the density of the wyoming,0,0,0,0
+"SELECT density FROM state WHERE state_name  =  ""wyoming"";",what is the population density of wyoming,0,0,0,0
+"SELECT density FROM state WHERE state_name  =  ""wyoming"";",what is the density of wyoming,0,0,0,0
+"SELECT lowest_point FROM highlow WHERE state_name  =  ""iowa"";",what is the lowest point in iowa,0,0,0,0
+"SELECT lowest_point FROM highlow WHERE state_name  =  ""iowa"";",what is the lowest point in iowa in meters,0,0,0,0
+"SELECT lowest_point FROM highlow WHERE state_name  =  ""iowa"";",what is the lowest point in the state of iowa,0,0,0,0
+"SELECT lowest_point FROM highlow WHERE state_name  =  ""iowa"";",where is the lowest point in iowa,0,0,0,0
+"SELECT lowest_point FROM highlow WHERE state_name  =  ""iowa"";",what is the lowest point of iowa,0,0,0,0
+"SELECT lowest_point FROM highlow WHERE state_name  =  ""iowa"";",where is the lowest spot in iowa,0,0,0,0
+SELECT SUM ( LENGTH ) FROM river;,what is the total length of all rivers in the usa,0,0,0,0
+SELECT traverse FROM river WHERE LENGTH  >  750;,what states contain at least one major rivers,0,0,0,0
+SELECT state_name FROM mountain;,where are mountains,0,0,0,0
+"SELECT river_name FROM river WHERE country_name != ""usa"";",which rivers do not run through usa,0,0,0,0
+"SELECT state_name FROM mountain WHERE mountain_name  =  ""whitney"";",which state is mount whitney in,0,0,0,0
+"SELECT state_name FROM mountain WHERE mountain_name  =  ""whitney"";",in what state is mount whitney,0,0,0,0
+"SELECT state_name FROM mountain WHERE mountain_name  =  ""whitney"";",where is mount whitney,0,0,0,0
+"SELECT state_name FROM mountain WHERE mountain_name  =  ""whitney"";",where is mount whitney located,0,0,0,0
+SELECT traverse FROM river;,which states have a river,0,0,0,0
+SELECT traverse FROM river;,what states have rivers running through them,0,0,0,0
+"SELECT state_name FROM city WHERE city_name  =  ""austin"" AND population  >  150000;",which states have a major city named austin,0,0,0,0
+"SELECT state_name FROM state WHERE capital  =  ""salem"";",what state is salem the capital of,0,0,0,0
+"SELECT state_name FROM state WHERE capital  =  ""salem"";",what states capital is salem,0,0,0,0
+"SELECT state_name FROM state WHERE capital  =  ""salem"";",salem is the capital of which state,0,0,0,0
+"SELECT state_name FROM state WHERE capital  =  ""salem"";",what state has the capital salem,0,0,0,0
+SELECT COUNT ( river_name ) FROM river;,how many rivers are there in us,0,0,0,0
+SELECT DISTINCT capital FROM state;,name the 50 capitals in the usa,0,0,0,0
+"SELECT COUNT ( state_name ) FROM city WHERE city_name  =  ""springfield"";",how many states have a city named springfield,0,0,0,0
+"SELECT COUNT ( state_name ) FROM city WHERE city_name  =  ""springfield"";",how many states have a city called springfield,0,0,0,0
+"SELECT COUNT ( state_name ) FROM city WHERE city_name  =  ""springfield"";",how many states have cities named springfield,0,0,0,0
+"SELECT COUNT ( state_name ) FROM city WHERE city_name  =  ""springfield"";",how many states have cities or towns named springfield,0,0,0,0
+"SELECT COUNT ( city_name ) FROM city WHERE population  >  150000 AND state_name  =  ""texas"";",how many major cities are in texas,0,0,0,0
+"SELECT COUNT ( city_name ) FROM city WHERE population  >  150000 AND state_name  =  ""texas"";",how many big cities are in texas,0,0,0,0
+"SELECT COUNT ( city_name ) FROM city WHERE population  >  150000 AND state_name  =  ""texas"";",how many major cities are there in texas,0,0,0,0
+SELECT highest_elevation FROM highlow;,how high are the highest points of all the states,0,0,0,0
+"SELECT COUNT ( traverse ) FROM river WHERE river_name  =  ""missouri"";",how many states does the missouri run through,0,0,0,0
+"SELECT COUNT ( traverse ) FROM river WHERE river_name  =  ""missouri"";",how many states does the missouri river flow through,0,0,0,0
+"SELECT COUNT ( traverse ) FROM river WHERE river_name  =  ""missouri"";",how many states does the missouri river run through,0,0,0,0
+"SELECT population / area FROM state WHERE state_name  =  ""pennsylvania"";",what is the average population per square km in pennsylvania,0,0,0,0
+SELECT COUNT ( DISTINCT state_name ) FROM border_info;,how many states border at least one other state,0,0,0,0
+"SELECT MAX ( DISTINCT highest_elevation ) FROM highlow WHERE state_name  =  ""texas"";",what is the height of the highest mountain in texas,0,0,0,0
+SELECT lake_name FROM lake WHERE area  >  750;,what are the major lakes in united states,0,0,0,0
+SELECT lake_name FROM lake WHERE area  >  750;,show me all the major lakes in the us,0,0,0,0
+SELECT lake_name FROM lake;,name all the lakes of us,0,0,0,0
+"SELECT COUNT ( river_name ) FROM river WHERE LENGTH  >  750 AND traverse  =  ""ohio"";",how many major rivers cross ohio,0,0,0,0
+SELECT COUNT ( DISTINCT traverse ) FROM river WHERE LENGTH  >  750;,how many states are next to major rivers,0,0,0,0
+"SELECT mountain_altitude FROM mountain WHERE mountain_name  =  ""mckinley"";",what is the height of mount mckinley,0,0,0,0
+"SELECT mountain_name FROM mountain WHERE state_name  =  ""alaska"";",what mountains are in alaska,0,0,0,0
+SELECT COUNT ( traverse ) FROM river WHERE LENGTH  >  750;,how many states have major rivers,0,0,0,0
+"SELECT COUNT ( city_name ) FROM city WHERE state_name  =  ""texas"";",how many cities are in texas,0,0,0,0
+"SELECT COUNT ( city_name ) FROM city WHERE state_name  =  ""texas"";",how many cities does texas have,0,0,0,0
+SELECT area FROM state;,what is the area of the states,0,0,0,0
+SELECT MAX ( area ) FROM state;,what is the size of the largest state in the usa,0,0,0,0
+SELECT MAX ( area ) FROM state;,what is the area of the largest state,0,0,0,0
+SELECT city_name FROM city;,give me the cities in usa,0,0,0,0
+"SELECT country_name FROM state WHERE state_name  =  ""massachusetts"";",where is massachusetts,0,0,0,0
+SELECT river_name FROM river;,what are the major rivers in the us,0,0,0,0
+"SELECT COUNT ( city_name ) FROM city WHERE city_name  =  ""austin"";",how many cities named austin are there in the usa,0,0,0,0
+"SELECT LENGTH FROM river WHERE river_name  =  ""colorado"" AND traverse  =  ""texas"";",what is the length of the colorado river in texas,0,0,0,0
+"SELECT density FROM state WHERE capital  =  ""austin"";",what is the population density in the state with capital austin,0,0,0,0
+"SELECT lowest_elevation FROM highlow WHERE lowest_point  =  ""death valley"";",what is the elevation of death valley,0,0,0,0
+SELECT AVG ( population ) FROM state;,what is the average population of the us by state,0,0,0,0
+"SELECT DISTINCT paperid FROM paper WHERE title  =  ""machine networks for one shot learning"";",List all academic papers on machine networks for one shot learning,0,0,0,0
+"SELECT DISTINCT paperid FROM paper WHERE title  =  ""machine networks for one shot learning"";",machine networks for one shot learning,0,0,0,0
+SELECT DISTINCT COUNT ( DISTINCT paperid ) FROM paper;,How many papers are there ?,0,0,0,0
+SELECT DISTINCT paperid FROM paper WHERE YEAR  =  2014;,papers from 2014,0,0,0,0
+SELECT DISTINCT paperid FROM paper WHERE YEAR  =  2014;,2014 papers,0,0,0,0
+SELECT DISTINCT venueid FROM paper WHERE YEAR  =  2013;,conferences in 2013,0,0,0,0
+SELECT DISTINCT paperid FROM paper WHERE YEAR != 2015;,papers that were not published in the last year,0,0,0,0
+"SELECT DISTINCT paperid  ,  title FROM paper WHERE title LIKE ""the effects of juicing for cancer patients"" AND YEAR  >  2006;",What articles have been published since 2006 about the effects of juicing for cancer patients ?,0,0,0,0
+"SELECT DISTINCT venueid FROM venue WHERE venuename  =  ""Neuroscience"";",What venues are for Neuroscience ?,0,0,0,0
+"SELECT DISTINCT venueid FROM paper WHERE title  =  ""Fracture of acrylic bone cement"";",What is the venue of Fracture of acrylic bone cement ?,0,0,0,0
+"SELECT DISTINCT title  ,  YEAR FROM paper WHERE title  =  ""A Switching Architecture For ISDN"";","What is the year of publication of "" A Switching Architecture For ISDN "" ?",0,0,0,0
+SELECT name FROM business WHERE rating  >  4.5;,List all the businesses with more than 4.5 stars,0,0,0,0
+SELECT name FROM business WHERE rating  =  3.5;,List all businesses with rating 3.5,0,0,0,0
+"SELECT user_id FROM USER WHERE name  =  ""Michelle"";",List all user ids with name Michelle,0,0,0,0
+"SELECT state FROM business WHERE name  =  ""Whataburger"";",Find all states in which there is a Whataburger,0,0,0,0
+SELECT city FROM business WHERE rating  <  1.5;,Find the cities of businesses rated below 1.5,0,0,0,0
+"SELECT city FROM business WHERE name  =  ""Taj Mahal"";","Find all cities which has a "" Taj Mahal "" .",0,0,0,0
+SELECT text FROM review WHERE rating  <  1;,List all the reviews which rated a business less than 1,0,0,0,0
+"SELECT full_address FROM business WHERE city  =  ""Los Angeles"" AND name  =  ""Walmart"";","List the addresses of all Walmart in "" Los Angeles """,0,0,0,0
+"SELECT name FROM business WHERE rating  <  2 AND state  =  ""Texas"";",Find all businesses in Texas with a rating below 2,0,0,0,0
+"SELECT business_id FROM business WHERE city  =  ""Los Angeles"" AND name  =  ""Apple Store"";","Find all Apple Store in "" Los Angeles """,0,0,0,0
+SELECT COUNT ( DISTINCT text ) FROM tip WHERE YEAR  =  2015;,How many tips have been written in 2015,0,0,0,0
+"SELECT COUNT ( DISTINCT business_id ) FROM business WHERE city  =  ""Dallas"" AND name  =  ""Starbucks"" AND state  =  ""Texas"";",How many Starbucks are there in Dallas Texas ?,0,0,0,0
+"SELECT review_count FROM business WHERE name  =  ""Acacia Cafe"";","How many reviews does "" Acacia Cafe "" have ?",0,0,0,0
+"SELECT COUNT ( DISTINCT business_id ) FROM business WHERE city  =  ""Los Angeles"" AND name  =  ""Target"";","How many Target are there in "" Los Angeles "" ?",0,0,0,0
+SELECT AVG ( rating ) FROM review WHERE YEAR  =  2014;,What is the average rating of reviews written in year 2014 ?,0,0,0,0
+"SELECT COUNT ( DISTINCT name ) FROM USER WHERE name  =  ""Michelle"";",Find the number of users called Michelle,0,0,0,0
+"SELECT COUNT ( DISTINCT city ) FROM business WHERE name  =  ""Panda Express"";","Return me the number of cities that has "" Panda Express "" .",0,0,0,0
+"SELECT COUNT ( DISTINCT text ) FROM review WHERE MONTH  =  ""March"";",Find the total number of reviews written in March,0,0,0,0
+"SELECT homepage FROM journal WHERE name  =  ""PVLDB"";",return me the homepage of PVLDB .,0,0,0,0
+"SELECT homepage FROM author WHERE name  =  ""H. V. Jagadish"";","return me the homepage of "" H. V. Jagadish "" .",0,0,0,0
+"SELECT abstract FROM publication WHERE title  =  ""Making database systems usable"";","return me the abstract of "" Making database systems usable "" .",0,0,0,0
+"SELECT YEAR FROM publication WHERE title  =  ""Making database systems usable"";","return me the year of "" Making database systems usable """,0,0,0,0
+"SELECT YEAR FROM publication WHERE title  =  ""Making database systems usable"";","return me the year of "" Making database systems usable "" .",0,0,0,0
+SELECT title FROM publication WHERE YEAR  >  2000;,return me the papers after 2000 .,0,0,0,0
+"SELECT homepage FROM conference WHERE name  =  ""VLDB"";",return me the homepage of the VLDB conference .,0,0,0,0
+SELECT keyword FROM keyword;,return me all the keywords .,0,0,0,0
+SELECT name FROM organization;,return me all the organizations .,0,0,0,0
+"SELECT name FROM organization WHERE continent  =  ""North America"";","return me all the organizations in "" North America "" .",0,0,0,0
+"SELECT homepage FROM organization WHERE name  =  ""University of Michigan"";","return me the homepage of "" University of Michigan "" .",0,0,0,0
+"SELECT reference_num FROM publication WHERE title  =  ""Making database systems usable"";","return me the number of references of "" Making database systems usable "" .",0,0,0,0
+"SELECT reference_num FROM publication WHERE title  =  ""Making database systems usable"";","return me the references of "" Making database systems usable "" .",0,0,0,0
+"SELECT citation_num FROM publication WHERE title  =  ""Making database systems usable"";","return me the number of citations of "" Making database systems usable "" .",0,0,0,0
+"SELECT citation_num FROM publication WHERE title  =  ""Making database systems usable"";","return me the citations of "" Making database systems usable "" .",0,0,0,0
+SELECT title FROM publication WHERE citation_num  >  200;,return me the paper with more than 200 citations .,0,0,0,0
+SELECT title FROM publication WHERE citation_num  >  200 AND YEAR  >  2000;,return me the paper after 2000 with more than 200 citations .,0,0,0,0
+SELECT COUNT ( DISTINCT title ) FROM publication WHERE YEAR  >  2000;,return me the number of papers after 2000 .,0,0,0,0
+SELECT COUNT ( DISTINCT keyword ) FROM keyword;,return me the number of keywords .,0,0,0,0
+SELECT COUNT ( DISTINCT name ) FROM organization;,return me the number of the organizations .,0,0,0,0
+"SELECT COUNT ( DISTINCT name ) FROM organization WHERE continent  =  ""North America"";","return me the number of the organizations in "" North America "" .",0,0,0,0
+SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1;,return me the paper with the most citations .,0,0,0,0
+SELECT title FROM publication WHERE YEAR  >  2000 ORDER BY citation_num DESC LIMIT 1;,return me the paper after 2000 with the most citations .,0,0,0,0
+"SELECT release_year FROM movie WHERE title  =  ""The Imitation Game"";","What year is the movie "" The Imitation Game "" from ?",0,0,0,0
+"SELECT release_year FROM movie WHERE title  =  ""The Imitation Game"";","What year was the movie "" The Imitation Game "" produced",0,0,0,0
+"SELECT birth_year FROM actor WHERE name  =  ""Benedict Cumberbatch"";","What year was "" Benedict Cumberbatch "" born ?",0,0,0,0
+"SELECT birth_year FROM actor WHERE name  =  ""Benedict Cumberbatch"";","In what year was "" Benedict Cumberbatch "" born",0,0,0,0
+"SELECT nationality FROM actor WHERE name  =  ""Christoph Waltz"";","What is the nationality of the actress "" Christoph Waltz "" ?",0,0,0,0
+"SELECT nationality FROM actor WHERE name  =  ""Christoph Waltz"";","What is the nationality of the actor "" Christoph Waltz "" ?",0,0,0,0
+SELECT title FROM movie WHERE release_year  =  2015;,Find all movies produced in 2015,0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Tehran"";","Find all actors born in "" Tehran """,0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Tehran"";",Find all actors born in Tehran,0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Tehran"";",Which actors were born in Tehran,0,0,0,0
+"SELECT name FROM actor WHERE nationality  =  ""Afghanistan"";",Find all actors who are from Afghanistan,0,0,0,0
+"SELECT name FROM actor WHERE nationality  =  ""Afghanistan"";",Find all actors from Afghanistan,0,0,0,0
+"SELECT name FROM actor WHERE nationality  =  ""Afghanistan"";",Give me the name of all the actors from Afghanistan,0,0,0,0
+SELECT name FROM actor WHERE birth_year  =  1984;,Find all actors who were born in 1984,0,0,0,0
+"SELECT birth_year FROM actor WHERE name  =  ""actor_name0"";","When was "" Kevin Spacey "" born ?",0,0,0,0
+"SELECT birth_year FROM actor WHERE name  =  ""actor_name0"";","In what year was "" Kevin Spacey "" born ?",0,0,0,0
+"SELECT birth_city FROM director WHERE name  =  ""director_name0"";","Where is the birth place of "" Kevin Spacey """,0,0,0,0
+"SELECT birth_city FROM director WHERE name  =  ""director_name0"";","In what city was "" Kevin Spacey "" born ?",0,0,0,0
+"SELECT nationality FROM director WHERE name  =  ""director_name0"";","What is the nationality of "" Kevin Spacey "" ?",0,0,0,0
+"SELECT budget FROM movie WHERE title  =  ""Finding Nemo"";","How much was the budget of "" Finding Nemo """,0,0,0,0
+"SELECT budget FROM movie WHERE release_year  =  2007 AND title  =  ""Juno"";",What was the budget of the movie Juno from 2007 ?,0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Austin"" AND birth_year  >  1980;","Find all actors born in "" Austin "" after 1980",0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Austin"" AND birth_year  >  1980;","Who are the actors born in "" Austin "" after 1980 ?",0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Austin"" AND birth_year  >  1980;",Find all actors from Austin born after 1980,0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""New York City"" AND birth_year  =  1984;","Find all actors who were born in "" New York City "" in 1984",0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""Austin"" AND gender  =  ""female"";",Find all the female actors from Austin,0,0,0,0
+"SELECT name FROM actor WHERE birth_year  >  1980 AND nationality  =  ""Italy"";",Find all actors from Italy born after 1980,0,0,0,0
+"SELECT name FROM actor WHERE birth_city  =  ""New York City"" AND birth_year  >  1980 AND gender  =  ""female"";","Find all the female actors born in "" New York City "" after 1980",0,0,0,0
+"SELECT name FROM director WHERE nationality  =  ""Afghanistan"";",Find all the directors who are from Afghanistan,0,0,0,0
+SELECT COUNT ( DISTINCT title  ) FROM movie WHERE release_year  =  2013;,How many movies were produced in the year 2013 ?,0,0,0,0
+SELECT COUNT ( DISTINCT title  ) FROM movie WHERE release_year  =  2013;,What is the number of movies produced in 2013 ?,0,0,0,0
+"SELECT COUNT ( DISTINCT name  ) FROM actor WHERE birth_city  =  ""Los Angeles"" AND birth_year  >  2000;","How many actors were born in "" Los Angeles "" after 2000 ?",0,0,0,0
+"SELECT COUNT ( DISTINCT name  ) FROM actor WHERE birth_city  =  ""New York City"" AND birth_year  >  1980 AND gender  =  ""female"";","How many female actors were born in "" New York City "" after 1980 ?",0,0,0,0
+SELECT count(*) FROM singer,How many singers do we have?,0,0,0,0
+SELECT count(*) FROM singer,What is the total number of singers?,0,0,0,0
+"SELECT name ,  country ,  age FROM singer ORDER BY age DESC","Show name, country, age for all singers ordered by age from the oldest to the youngest.",0,0,0,0
+"SELECT name ,  country ,  age FROM singer ORDER BY age DESC","What are the names, countries, and ages for every singer in descending order of age?",0,0,0,0
+"SELECT avg(age) ,  min(age) ,  max(age) FROM singer WHERE country  =  'France'","What is the average, minimum, and maximum age of all singers from France?",0,0,0,0
+"SELECT avg(age) ,  min(age) ,  max(age) FROM singer WHERE country  =  'France'","What is the average, minimum, and maximum age for all French singers?",0,0,0,0
+"SELECT song_name ,  song_release_year FROM singer ORDER BY age LIMIT 1",Show the name and the release year of the song by the youngest singer.,0,0,0,0
+"SELECT song_name ,  song_release_year FROM singer ORDER BY age LIMIT 1",What are the names and release years for all the songs of the youngest singer?,0,0,0,0
+SELECT DISTINCT country FROM singer WHERE age  >  20,What are all distinct countries where singers above age 20 are from?,0,0,0,0
+SELECT DISTINCT country FROM singer WHERE age  >  20,What are  the different countries with singers above age 20?,0,0,0,0
+"SELECT LOCATION ,  name FROM stadium WHERE capacity BETWEEN 5000 AND 10000",Show location and name for all stadiums with a capacity between 5000 and 10000.,0,0,0,0
+"SELECT LOCATION ,  name FROM stadium WHERE capacity BETWEEN 5000 AND 10000",What are the locations and names of all stations with capacity between 5000 and 10000?,0,0,0,0
+"select max(capacity), average from stadium",What is the maximum capacity and the average of all stadiums ?,0,0,0,0
+"select avg(capacity) ,  max(capacity) from stadium",What is the average and maximum capacities for all stadiums ?,0,0,0,0
+"SELECT name ,  capacity FROM stadium ORDER BY average DESC LIMIT 1",What is the name and capacity for the stadium with highest average attendance?,0,0,0,0
+"SELECT name ,  capacity FROM stadium ORDER BY average DESC LIMIT 1",What is the name and capacity for the stadium with the highest average attendance?,0,0,0,0
+SELECT count(*) FROM concert WHERE YEAR  =  2014 OR YEAR  =  2015,How many concerts are there in year 2014 or 2015?,0,0,0,0
+SELECT count(*) FROM concert WHERE YEAR  =  2014 OR YEAR  =  2015,How many concerts occurred in 2014 or 2015?,0,0,0,0
+"SELECT name ,  country FROM singer WHERE song_name LIKE '%Hey%'",what is the name and nation of the singer who have a song having 'Hey' in its name?,0,0,0,0
+"SELECT name ,  country FROM singer WHERE song_name LIKE '%Hey%'",What is the name and country of origin of every singer who has a song with the word 'Hey' in its title?,0,0,0,0
+SELECT count(*) FROM pets WHERE weight  >  10,Find the number of pets whose weight is heavier than 10.,0,0,0,0
+SELECT count(*) FROM pets WHERE weight  >  10,How many pets have a greater weight than 10?,0,0,0,0
+SELECT weight FROM pets ORDER BY pet_age LIMIT 1,Find the weight of the youngest dog.,0,0,0,0
+SELECT weight FROM pets ORDER BY pet_age LIMIT 1,How much does the youngest dog weigh?,0,0,0,0
+SELECT count(DISTINCT pettype) FROM pets,Find the number of distinct type of pets.,0,0,0,0
+SELECT count(DISTINCT pettype) FROM pets,How many different types of pet are there?,0,0,0,0
+"SELECT pettype ,  weight FROM pets ORDER BY pet_age LIMIT 1",Find the type and weight of the youngest pet.,0,0,0,0
+"SELECT pettype ,  weight FROM pets ORDER BY pet_age LIMIT 1","What type of pet is the youngest animal, and how much does it weigh?",0,0,0,0
+"SELECT petid ,  weight FROM pets WHERE pet_age  >  1",Find the id and weight of all pets whose age is older than 1.,0,0,0,0
+"SELECT petid ,  weight FROM pets WHERE pet_age  >  1",What is the id and weight of every pet who is older than 1?,0,0,0,0
+SELECT count(*) FROM CONTINENTS;,How many continents are there?,0,0,0,0
+SELECT count(*) FROM CONTINENTS;,What is the number of continents?,0,0,0,0
+SELECT count(*) FROM COUNTRIES;,How many countries are listed?,0,0,0,0
+SELECT count(*) FROM COUNTRIES;,How many countries exist?,0,0,0,0
+SELECT avg(mpg) FROM CARS_DATA WHERE Cylinders  =  4;,What is the average miles per gallon(mpg) of the cars with 4 cylinders?,0,0,0,0
+SELECT avg(mpg) FROM CARS_DATA WHERE Cylinders  =  4;,What is the average miles per gallon of all the cards with 4 cylinders?,0,0,0,0
+select min(weight) from cars_data where cylinders  =  8 and year  =  1974,What is the smallest weight of the car produced with 8 cylinders on 1974 ?,0,0,0,0
+select min(weight) from cars_data where cylinders  =  8 and year  =  1974,What is the minimum weight of the car with 8 cylinders produced in 1974 ?,0,0,0,0
+"SELECT Maker ,  Model FROM MODEL_LIST;",What are all the makers and models?,0,0,0,0
+"SELECT Maker ,  Model FROM MODEL_LIST;",What are the makers and models?,0,0,0,0
+SELECT count(*) FROM CARS_DATA WHERE horsepower  >  150;,What is the number of the cars with horsepower more than 150?,0,0,0,0
+SELECT count(*) FROM CARS_DATA WHERE horsepower  >  150;,What is the number of cars with a horsepower greater than 150?,0,0,0,0
+SELECT avg(horsepower) FROM CARS_DATA WHERE YEAR  <  1980;,What is the average horsepower of the cars before 1980?,0,0,0,0
+select avg(horsepower) from cars_data where year  <  1980;,What is the average horsepower for all cars produced before 1980 ?,0,0,0,0
+SELECT count(*) FROM CARS_DATA WHERE Cylinders  >  4;,How many cars have more than 4 cylinders?,0,0,0,0
+SELECT count(*) FROM CARS_DATA WHERE Cylinders  >  4;,What is the number of cars with more than 4 cylinders?,0,0,0,0
+SELECT count(*) FROM CARS_DATA WHERE YEAR  =  1980;,how many cars were produced in 1980?,0,0,0,0
+SELECT count(*) FROM CARS_DATA WHERE YEAR  =  1980;,"In 1980, how many cars were made?",0,0,0,0
+select distinct year from cars_data where weight between 3000 and 4000;,In which years cars were produced weighing no less than 3000 and no more than 4000 ?,0,0,0,0
+select distinct year from cars_data where weight between 3000 and 4000;,What are the different years in which there were cars produced that weighed less than 4000 and also cars that weighted more than 3000 ?,0,0,0,0
+SELECT T1.horsepower FROM CARS_DATA AS T1 ORDER BY T1.accelerate DESC LIMIT 1;,What is the horsepower of the car with the largest accelerate?,0,0,0,0
+SELECT T1.horsepower FROM CARS_DATA AS T1 ORDER BY T1.accelerate DESC LIMIT 1;,What is the horsepower of the car with the greatest accelerate?,0,0,0,0
+SELECT COUNT(*) FROM CARS_DATA WHERE Cylinders  >  6;,How many cars has over 6 cylinders?,0,0,0,0
+SELECT COUNT(*) FROM CARS_DATA WHERE Cylinders  >  6;,What is the number of carsw ith over 6 cylinders?,0,0,0,0
+select max(mpg) from cars_data where cylinders  =  8 or year  <  1980,What is the maximum miles per gallon of the car with 8 cylinders or produced before 1980 ?,0,0,0,0
+select max(mpg) from cars_data where cylinders  =  8 or year  <  1980,What is the maximum mpg of the cars that had 8 cylinders or that were produced before 1980 ?,0,0,0,0
+"SELECT Country FROM AIRLINES WHERE Airline  =  ""JetBlue Airways""","Which country does Airline ""JetBlue Airways"" belong to?",0,0,0,0
+"SELECT Country FROM AIRLINES WHERE Airline  =  ""JetBlue Airways""",What country is Jetblue Airways affiliated with?,0,0,0,0
+"SELECT Abbreviation FROM AIRLINES WHERE Airline  =  ""JetBlue Airways""","What is the abbreviation of Airline ""JetBlue Airways""?",0,0,0,0
+"SELECT Abbreviation FROM AIRLINES WHERE Airline  =  ""JetBlue Airways""",Which abbreviation corresponds to Jetblue Airways?,0,0,0,0
+"SELECT Airline ,  Abbreviation FROM AIRLINES WHERE Country  =  ""USA""","List all airline names and their abbreviations in ""USA"".",0,0,0,0
+"SELECT Airline ,  Abbreviation FROM AIRLINES WHERE Country  =  ""USA""",What are the airline names and abbreviations for airlines in the USA?,0,0,0,0
+"SELECT AirportCode ,  AirportName FROM AIRPORTS WHERE city  =  ""Anthony""",List the airport code and name in the city of Anthony.,0,0,0,0
+"SELECT AirportCode ,  AirportName FROM AIRPORTS WHERE city  =  ""Anthony""",Give the airport code and airport name corresonding to the city Anthony.,0,0,0,0
+SELECT count(*) FROM AIRLINES,How many airlines do we have?,0,0,0,0
+SELECT count(*) FROM AIRLINES,What is the total number of airlines?,0,0,0,0
+SELECT count(*) FROM AIRPORTS,How many airports do we have?,0,0,0,0
+SELECT count(*) FROM AIRPORTS,Return the number of  airports.,0,0,0,0
+SELECT count(*) FROM FLIGHTS,How many flights do we have?,0,0,0,0
+SELECT count(*) FROM FLIGHTS,Return the number of flights.,0,0,0,0
+"SELECT Airline FROM AIRLINES WHERE Abbreviation  =  ""UAL""",Which airline has abbreviation 'UAL'?,0,0,0,0
+"SELECT Airline FROM AIRLINES WHERE Abbreviation  =  ""UAL""",Give the airline with abbreviation 'UAL'.,0,0,0,0
+"SELECT count(*) FROM AIRLINES WHERE Country  =  ""USA""",How many airlines are from USA?,0,0,0,0
+"SELECT count(*) FROM AIRLINES WHERE Country  =  ""USA""",Return the number of airlines in the USA.,0,0,0,0
+"SELECT City ,  Country FROM AIRPORTS WHERE AirportName  =  ""Alton""",Which city and country is the Alton airport at?,0,0,0,0
+"SELECT City ,  Country FROM AIRPORTS WHERE AirportName  =  ""Alton""",Give the city and country for the Alton airport.,0,0,0,0
+"SELECT AirportName FROM AIRPORTS WHERE AirportCode  =  ""AKO""",What is the airport name for airport 'AKO'?,0,0,0,0
+"SELECT AirportName FROM AIRPORTS WHERE AirportCode  =  ""AKO""",Return the name of the airport with code 'AKO'.,0,0,0,0
+"SELECT AirportName FROM AIRPORTS WHERE City = ""Aberdeen""",What are airport names at City 'Aberdeen'?,0,0,0,0
+"SELECT AirportName FROM AIRPORTS WHERE City = ""Aberdeen""",What are the names of airports in Aberdeen?,0,0,0,0
+"SELECT count(*) FROM FLIGHTS WHERE SourceAirport  =  ""APG""",How many flights depart from 'APG'?,0,0,0,0
+"SELECT count(*) FROM FLIGHTS WHERE SourceAirport  =  ""APG""",Count the number of flights departing from 'APG'.,0,0,0,0
+"SELECT count(*) FROM FLIGHTS WHERE DestAirport  =  ""ATO""",How many flights have destination ATO?,0,0,0,0
+"SELECT count(*) FROM FLIGHTS WHERE DestAirport  =  ""ATO""",Count the number of flights into ATO.,0,0,0,0
+"SELECT FlightNo FROM FLIGHTS WHERE SourceAirport  =  ""APG""","What are flight numbers of flights departing from Airport ""APG""?",0,0,0,0
+"SELECT FlightNo FROM FLIGHTS WHERE SourceAirport  =  ""APG""",Give the flight numbers of flights leaving from APG.,0,0,0,0
+"SELECT FlightNo FROM FLIGHTS WHERE DestAirport  =  ""APG""","What are flight numbers of flights arriving at Airport ""APG""?",0,0,0,0
+"SELECT FlightNo FROM FLIGHTS WHERE DestAirport  =  ""APG""",Give the flight numbers of flights landing at APG.,0,0,0,0
+SELECT count(*) FROM employee,How many employees are there?,0,0,0,0
+SELECT count(*) FROM employee,Count the number of employees,0,0,0,0
+SELECT name FROM employee ORDER BY age,Sort employee names by their age in ascending order.,0,0,0,0
+SELECT name FROM employee ORDER BY age,List the names of employees and sort in ascending order of age.,0,0,0,0
+"SELECT manager_name ,  district FROM shop ORDER BY number_products DESC LIMIT 1",Find the manager name and district of the shop whose number of products is the largest.,0,0,0,0
+"SELECT manager_name ,  district FROM shop ORDER BY number_products DESC LIMIT 1",What are the manager name and district of the shop that sells the largest number of products?,0,0,0,0
+"SELECT min(Number_products) ,  max(Number_products) FROM shop",find the minimum and maximum number of products of all stores.,0,0,0,0
+"SELECT min(Number_products) ,  max(Number_products) FROM shop",What are the minimum and maximum number of products across all the shops?,0,0,0,0
+"SELECT name ,  LOCATION ,  district FROM shop ORDER BY number_products DESC","Return the name, location and district of all shops in descending order of number of products.",0,0,0,0
+"SELECT name ,  LOCATION ,  district FROM shop ORDER BY number_products DESC","Sort all the shops by number products in descending order, and return the name, location and district of each shop.",0,0,0,0
+SELECT sum(bonus) FROM evaluation,What is total bonus given in all evaluations?,0,0,0,0
+SELECT sum(bonus) FROM evaluation,Find the total amount of bonus given in all the evaluations.,0,0,0,0
+SELECT * FROM hiring,Give me all the information about hiring.,0,0,0,0
+SELECT * FROM hiring,What is all the information about hiring?,0,0,0,0
+SELECT count(DISTINCT LOCATION) FROM shop,How many different store locations are there?,0,0,0,0
+SELECT count(DISTINCT LOCATION) FROM shop,Count the number of distinct store locations.,0,0,0,0
+SELECT count(*) FROM Documents,How many documents do we have?,0,0,0,0
+SELECT count(*) FROM Documents,Count the number of documents.,0,0,0,0
+"SELECT document_id ,  document_name ,  document_description FROM Documents","List document IDs, document names, and document descriptions for all documents.",0,0,0,0
+"SELECT document_id ,  document_name ,  document_description FROM Documents","What are the ids, names, and descriptions for all documents?",0,0,0,0
+"SELECT document_name ,  template_id FROM Documents WHERE Document_Description LIKE ""%w%""",What is the document name and template id for document with description with the letter 'w' in it?,0,0,0,0
+"SELECT document_name ,  template_id FROM Documents WHERE Document_Description LIKE ""%w%""",Return the names and template ids for documents that contain the letter w in their description.,0,0,0,0
+"SELECT document_id ,  template_id ,  Document_Description FROM Documents WHERE document_name  =  ""Robbin CV""","What is the document id, template id and description for document named ""Robbin CV""?",0,0,0,0
+"SELECT document_id ,  template_id ,  Document_Description FROM Documents WHERE document_name  =  ""Robbin CV""","Return the document id, template id, and description for the document with the name Robbin CV.",0,0,0,0
+SELECT count(DISTINCT template_id) FROM Documents,How many different templates do all document use?,0,0,0,0
+SELECT count(DISTINCT template_id) FROM Documents,Count the number of different templates used for documents.,0,0,0,0
+SELECT count(*) FROM Templates,How many templates do we have?,0,0,0,0
+SELECT count(*) FROM Templates,Count the number of templates.,0,0,0,0
+"SELECT template_id ,  version_number ,  template_type_code FROM Templates","Show template ids, version numbers, and template type codes for all templates.",0,0,0,0
+"SELECT template_id ,  version_number ,  template_type_code FROM Templates","What are the ids, version numbers, and type codes for each template?",0,0,0,0
+SELECT DISTINCT template_type_code FROM Templates,Show all distinct template type codes for all templates.,0,0,0,0
+SELECT DISTINCT template_type_code FROM Templates,What are the different template type codes?,0,0,0,0
+"SELECT template_id FROM Templates WHERE template_type_code  =  ""PP"" OR template_type_code  =  ""PPT""",What are the ids of templates with template type code PP or PPT?,0,0,0,0
+"SELECT template_id FROM Templates WHERE template_type_code  =  ""PP"" OR template_type_code  =  ""PPT""",Return the ids of templates that have the code PP or PPT.,0,0,0,0
+"SELECT count(*) FROM Templates WHERE template_type_code  =  ""CV""",How many templates have template type code CV?,0,0,0,0
+"SELECT count(*) FROM Templates WHERE template_type_code  =  ""CV""",Count the number of templates of the type CV.,0,0,0,0
+"SELECT version_number ,  template_type_code FROM Templates WHERE version_number  >  5",What is the version number and template type code for the template with version number later than 5?,0,0,0,0
+"SELECT version_number ,  template_type_code FROM Templates WHERE version_number  >  5",Return the version numbers and template type codes of templates with a version number greater than 5.,0,0,0,0
+"SELECT min(Version_Number) ,  template_type_code FROM Templates",What the smallest version number and its template type code?,0,0,0,0
+"SELECT min(Version_Number) ,  template_type_code FROM Templates","Return the lowest version number, along with its corresponding template type code.",0,0,0,0
+"SELECT template_type_code ,  template_type_description FROM Ref_template_types",Show all template type codes and descriptions.,0,0,0,0
+"SELECT template_type_code ,  template_type_description FROM Ref_template_types",What are the type codes and descriptions for all template types?,0,0,0,0
+"SELECT template_type_description FROM Ref_template_types WHERE template_type_code  =  ""AD""","What is the template type descriptions for template type code ""AD"".",0,0,0,0
+"SELECT template_type_description FROM Ref_template_types WHERE template_type_code  =  ""AD""",Return the template type description of the template type with the code AD.,0,0,0,0
+"SELECT template_type_code FROM Ref_template_types WHERE template_type_description  =  ""Book""","What is the template type code for template type description ""Book"".",0,0,0,0
+"SELECT template_type_code FROM Ref_template_types WHERE template_type_description  =  ""Book""","Return the type code of the template type with the description ""Book"".",0,0,0,0
+SELECT count(*) FROM Paragraphs,How many paragraphs in total?,0,0,0,0
+SELECT count(*) FROM Paragraphs,Count the number of paragraphs.,0,0,0,0
+select other_details from paragraphs where paragraph_text like 'korea',Show paragraph details for paragraph with text 'Korea ' .,0,0,0,0
+select other_details from paragraphs where paragraph_text like 'korea',What are the details for the paragraph that includes the text 'Korea ' ?,0,0,0,0
+SELECT count(*) FROM teacher,How many teachers are there?,0,0,0,0
+SELECT count(*) FROM teacher,What is the total count of teachers?,0,0,0,0
+SELECT Name FROM teacher ORDER BY Age ASC,List the names of teachers in ascending order of age.,0,0,0,0
+SELECT Name FROM teacher ORDER BY Age ASC,What are the names of the teachers ordered by ascending age?,0,0,0,0
+"SELECT Age ,  Hometown FROM teacher",What are the age and hometown of teachers?,0,0,0,0
+"SELECT Age ,  Hometown FROM teacher",What is the age and hometown of every teacher?,0,0,0,0
+"select name from teacher where hometown != ""little lever urban district""",List the name of teachers whose hometown is not `` Little Lever Urban District '' .,0,0,0,0
+"select name from teacher where hometown != ""little lever urban district""",What are the names of the teachers whose hometown is not `` Little Lever Urban District '' ?,0,0,0,0
+SELECT Name FROM teacher WHERE Age  =  32 OR Age  =  33,Show the name of teachers aged either 32 or 33?,0,0,0,0
+SELECT Name FROM teacher WHERE Age  =  32 OR Age  =  33,What are the names of the teachers who are aged either 32 or 33?,0,0,0,0
+SELECT Hometown FROM teacher ORDER BY Age ASC LIMIT 1,What is the hometown of the youngest teacher?,0,0,0,0
+SELECT Hometown FROM teacher ORDER BY Age ASC LIMIT 1,Where is the youngest teacher from?,0,0,0,0
+SELECT count(*) FROM visitor WHERE age  <  30,How many visitors below age 30 are there?,0,0,0,0
+SELECT name FROM visitor WHERE Level_of_membership  >  4 ORDER BY Level_of_membership DESC,"Find the names of the visitors whose membership level is higher than 4, and order the results by the level from high to low.",0,0,0,0
+SELECT avg(age) FROM visitor WHERE Level_of_membership  <=  4,What is the average age of the visitors whose membership level is not higher than 4?,0,0,0,0
+"SELECT name ,  Level_of_membership FROM visitor WHERE Level_of_membership  >  4 ORDER BY age DESC","Find the name and membership level of the visitors whose membership level is higher than 4, and sort by their age from old to young.",0,0,0,0
+"SELECT museum_id ,  name FROM museum ORDER BY num_of_staff DESC LIMIT 1",Find the id and name of the museum that has the most staff members?,0,0,0,0
+SELECT avg(num_of_staff) FROM museum WHERE open_year  <  2009,Find the average number of staff working for the museums that were open before 2009.,0,0,0,0
+"SELECT Num_of_Staff ,  Open_Year FROM museum WHERE name  =  'Plaza Museum'",What are the opening year and staff number of the museum named Plaza Museum?,0,0,0,0
+"SELECT avg(num_of_ticket) ,  max(num_of_ticket) FROM visit",What are the average and maximum number of tickets bought in all visits?,0,0,0,0
+SELECT count(*) FROM museum WHERE open_year  >  2013 OR open_year  <  2008,How many museums were opened after 2013 or before 2008?,0,0,0,0
+SELECT count(*) FROM players,Find the total number of players.,0,0,0,0
+SELECT count(*) FROM players,How many players are there?,0,0,0,0
+SELECT count(*) FROM matches,Find the total number of matches.,0,0,0,0
+SELECT count(*) FROM matches,Count the number of matches.,0,0,0,0
+"SELECT first_name ,  birth_date FROM players WHERE country_code  =  'USA'",List the first name and birth date of all players from the country with code USA.,0,0,0,0
+"SELECT first_name ,  birth_date FROM players WHERE country_code  =  'USA'",What are the first names and birth dates of players from the USA?,0,0,0,0
+"SELECT avg(loser_age) ,  avg(winner_age) FROM matches",Find the average age of losers and winners of all matches.,0,0,0,0
+"SELECT avg(loser_age) ,  avg(winner_age) FROM matches",What are the average ages of losers and winners across matches?,0,0,0,0
+SELECT avg(winner_rank) FROM matches,Find the average rank of winners in all matches.,0,0,0,0
+SELECT avg(winner_rank) FROM matches,What is the average rank for winners in all matches?,0,0,0,0
+SELECT min(loser_rank) FROM matches,Find the highest rank of losers in all matches.,0,0,0,0
+SELECT min(loser_rank) FROM matches,What is the best rank of losers across all matches?,0,0,0,0
+SELECT count(DISTINCT country_code) FROM players,find the number of distinct country codes of all players.,0,0,0,0
+SELECT count(DISTINCT country_code) FROM players,How many distinct countries do players come from?,0,0,0,0
+SELECT count(DISTINCT loser_name) FROM matches,Find the number of distinct name of losers.,0,0,0,0
+SELECT count(DISTINCT loser_name) FROM matches,How many different loser names are there?,0,0,0,0
+SELECT count(*) FROM matches WHERE YEAR  =  2013 OR YEAR  =  2016,List the number of all matches who played in years of 2013 or 2016.,0,0,0,0
+SELECT count(*) FROM matches WHERE YEAR  =  2013 OR YEAR  =  2016,How many matches were played in 2013 or 2016?,0,0,0,0
+"SELECT first_name ,  country_code FROM players ORDER BY birth_date LIMIT 1",Find the first name and country code of the oldest player.,0,0,0,0
+"SELECT first_name ,  country_code FROM players ORDER BY birth_date LIMIT 1",What is the first name and country code of the oldest player?,0,0,0,0
+"SELECT first_name ,  last_name FROM players ORDER BY birth_date",List the first and last name of all players in the order of birth date.,0,0,0,0
+"SELECT first_name ,  last_name FROM players ORDER BY birth_date","What are the full names of all players, sorted by birth date?",0,0,0,0
+"SELECT first_name ,  last_name FROM players WHERE hand  =  'L' ORDER BY birth_date",List the first and last name of all players who are left / L hand in the order of birth date.,0,0,0,0
+"SELECT first_name ,  last_name FROM players WHERE hand  =  'L' ORDER BY birth_date","What are the full names of all left handed players, in order of birth date?",0,0,0,0
+SELECT winner_name FROM matches WHERE tourney_name  =  'Australian Open' ORDER BY winner_rank_points DESC LIMIT 1,Find the name of the winner who has the highest rank points and participated in the Australian Open tourney.,0,0,0,0
+SELECT winner_name FROM matches WHERE tourney_name  =  'Australian Open' ORDER BY winner_rank_points DESC LIMIT 1,What is the name of the winner with the most rank points who participated in the Australian Open tournament?,0,0,0,0
+"SELECT winner_name ,  loser_name FROM matches ORDER BY minutes DESC LIMIT 1",find the names of loser and winner who played in the match with greatest number of minutes.,0,0,0,0
+"SELECT winner_name ,  loser_name FROM matches ORDER BY minutes DESC LIMIT 1",What are the names of the winner and loser who played in the longest match?,0,0,0,0
+"SELECT DISTINCT winner_name ,  winner_rank FROM matches ORDER BY winner_age LIMIT 3",Find the name and rank of the 3 youngest winners across all matches.,0,0,0,0
+"SELECT DISTINCT winner_name ,  winner_rank FROM matches ORDER BY winner_age LIMIT 3",What are the names and ranks of the three youngest winners across all matches?,0,0,0,0
+SELECT count(DISTINCT winner_name) FROM matches WHERE tourney_name  =  'WTA Championships' AND winner_hand  =  'L',How many different winners both participated in the WTA Championships and were left handed?,0,0,0,0
+SELECT count(DISTINCT winner_name) FROM matches WHERE tourney_name  =  'WTA Championships' AND winner_hand  =  'L',Find the number of left handed winners who participated in the WTA Championships.,0,0,0,0
+SELECT count(*) FROM ship WHERE disposition_of_ship  =  'Captured',How many ships ended up being 'Captured'?,0,0,0,0
+"SELECT name ,  tonnage FROM ship ORDER BY name DESC",List the name and tonnage ordered by in descending alphaetical order for the names.,0,0,0,0
+"SELECT name ,  date FROM battle","List the name, date and result of each battle.",0,0,0,0
+"SELECT max(killed) ,  min(killed) FROM death",What is maximum and minimum death toll caused each time?,0,0,0,0
+SELECT avg(injured) FROM death,What is the average number of injuries caused each time?,0,0,0,0
+"SELECT name ,  RESULT FROM battle WHERE bulgarian_commander != 'Boril'",What are the name and results of the battles when the bulgarian commander is not 'Boril',0,0,0,0
+SELECT name FROM battle WHERE bulgarian_commander  =  'Kaloyan' AND latin_commander  =  'Baldwin I',What are the distinct battle names which are between bulgarian commander 'Kaloyan' and latin commander 'Baldwin I'?,0,0,0,0
+SELECT count(DISTINCT RESULT) FROM battle,How many different results are there for the battles?,0,0,0,0
+SELECT note FROM death WHERE note LIKE '%East%',What are the notes of the death events which has substring 'East'?,0,0,0,0
+"SELECT line_1 ,  line_2 FROM addresses",what are all the addresses including line 1 and line 2?,0,0,0,0
+"SELECT line_1 ,  line_2 FROM addresses",What is the first and second line for all addresses?,0,0,0,0
+SELECT count(*) FROM Courses,How many courses in total are listed?,0,0,0,0
+SELECT count(*) FROM Courses,How many courses are there?,0,0,0,0
+SELECT course_description FROM Courses WHERE course_name  =  'math',How is the math course described?,0,0,0,0
+SELECT course_description FROM Courses WHERE course_name  =  'math',What are the descriptions for all the math courses?,0,0,0,0
+SELECT zip_postcode FROM Addresses WHERE city  =  'Port Chelsea',What is the zip code of the address in the city Port Chelsea?,0,0,0,0
+SELECT zip_postcode FROM Addresses WHERE city  =  'Port Chelsea',What is the zip code for Port Chelsea?,0,0,0,0
+SELECT count(DISTINCT department_id) FROM Degree_Programs,How many departments offer any degree?,0,0,0,0
+SELECT count(DISTINCT department_id) FROM Degree_Programs,How many different departments offer degrees?,0,0,0,0
+SELECT count(DISTINCT degree_summary_name) FROM Degree_Programs,How many different degree names are offered?,0,0,0,0
+SELECT count(DISTINCT degree_summary_name) FROM Degree_Programs,How many different degrees are offered?,0,0,0,0
+"SELECT section_name ,  section_description FROM Sections",What are the names and descriptions of all the sections?,0,0,0,0
+"SELECT section_name ,  section_description FROM Sections",What are the names and descriptions for all the sections?,0,0,0,0
+SELECT section_name FROM Sections ORDER BY section_name DESC,List the section_name in reversed lexicographical order.,0,0,0,0
+SELECT section_name FROM Sections ORDER BY section_name DESC,What are the names of the sections in reverse alphabetical order?,0,0,0,0
+SELECT department_description FROM Departments WHERE department_name LIKE '%computer%',What is the description of the department whose name has the substring the computer?,0,0,0,0
+SELECT department_description FROM Departments WHERE department_name LIKE '%computer%',What is the department description for the one whose name has the word computer?,0,0,0,0
+SELECT cell_mobile_number FROM Students WHERE first_name  =  'Timmothy' AND last_name  =  'Ward',What is the phone number of the man with the first name Timmothy and the last name Ward?,0,0,0,0
+select cell_mobile_number from students where first_name  =  'timmothy' and last_name  =  'ward',What is the mobile phone number of the student named Timmothy Ward ?,0,0,0,0
+"SELECT first_name ,  middle_name ,  last_name FROM Students ORDER BY date_first_registered ASC LIMIT 1","Who is the first student to register? List the first name, middle name and last name.",0,0,0,0
+"SELECT first_name ,  middle_name ,  last_name FROM Students ORDER BY date_first_registered ASC LIMIT 1","What is the first, middle, and last name of the first student to register?",0,0,0,0
+"SELECT first_name ,  middle_name ,  last_name FROM Students ORDER BY date_left ASC LIMIT 1","Who is the earliest graduate of the school? List the first name, middle name and last name.",0,0,0,0
+"SELECT first_name ,  middle_name ,  last_name FROM Students ORDER BY date_left ASC LIMIT 1","What is the first, middle, and last name of the earliest school graduate?",0,0,0,0
+SELECT first_name FROM Students WHERE current_address_id != permanent_address_id,Whose permanent address is different from his or her current address? List his or her first name.,0,0,0,0
+SELECT first_name FROM Students WHERE current_address_id != permanent_address_id,What is the first name of the student whose permanent address is different from his or her current one?,0,0,0,0
+SELECT avg(transcript_date) FROM Transcripts,"On average, when were the transcripts printed?",0,0,0,0
+SELECT avg(transcript_date) FROM Transcripts,What is the average transcript date?,0,0,0,0
+"SELECT transcript_date ,  other_details FROM Transcripts ORDER BY transcript_date ASC LIMIT 1",When is the first transcript released? List the date and details.,0,0,0,0
+"SELECT transcript_date ,  other_details FROM Transcripts ORDER BY transcript_date ASC LIMIT 1","What is the earliest date of a transcript release, and what details can you tell me?",0,0,0,0
+SELECT count(*) FROM Transcripts,How many transcripts are released?,0,0,0,0
+SELECT count(*) FROM Transcripts,How many transcripts are listed?,0,0,0,0
+SELECT transcript_date FROM Transcripts ORDER BY transcript_date DESC LIMIT 1,What is the last transcript release date?,0,0,0,0
+SELECT transcript_date FROM Transcripts ORDER BY transcript_date DESC LIMIT 1,When was the last transcript released?,0,0,0,0
+SELECT count(DISTINCT current_address_id) FROM Students,How many different addresses do the students currently live?,0,0,0,0
+SELECT count(DISTINCT current_address_id) FROM Students,What are the different addresses that have students living there?,0,0,0,0
+SELECT other_student_details FROM Students ORDER BY other_student_details DESC,List all the student details in reversed lexicographical order.,0,0,0,0
+SELECT other_student_details FROM Students ORDER BY other_student_details DESC,What other details can you tell me about students in reverse alphabetical order?,0,0,0,0
+SELECT section_description FROM Sections WHERE section_name  =  'h',Describe the section h.,0,0,0,0
+SELECT section_description FROM Sections WHERE section_name  =  'h',What is the description for the section named h?,0,0,0,0
+SELECT Title FROM Cartoon ORDER BY title,List the title of all cartoons in alphabetical order.,0,0,0,0
+SELECT Title FROM Cartoon ORDER BY title,What are the titles of the cartoons sorted alphabetically?,0,0,0,0
+"SELECT Title FROM Cartoon WHERE Directed_by = ""Ben Jones"";","List all cartoon directed by ""Ben Jones"".",0,0,0,0
+"SELECT Title FROM Cartoon WHERE Directed_by = ""Ben Jones"";",What are the names of all cartoons directed by Ben Jones?,0,0,0,0
+"SELECT count(*) FROM Cartoon WHERE Written_by = ""Joseph Kuhr"";","How many cartoons were written by ""Joseph Kuhr""?",0,0,0,0
+"SELECT count(*) FROM Cartoon WHERE Written_by = ""Joseph Kuhr"";",What is the number of cartoones written by Joseph Kuhr?,0,0,0,0
+"SELECT title ,  Directed_by FROM Cartoon ORDER BY Original_air_date",list all cartoon titles and their directors ordered by their air date,0,0,0,0
+"SELECT title ,  Directed_by FROM Cartoon ORDER BY Original_air_date",What is the name and directors of all the cartoons that are ordered by air date?,0,0,0,0
+"SELECT Title FROM Cartoon WHERE Directed_by = ""Ben Jones"" OR Directed_by = ""Brandon Vietti"";","List the title of all cartoon directed by ""Ben Jones"" or ""Brandon Vietti"".",0,0,0,0
+"SELECT Title FROM Cartoon WHERE Directed_by = ""Ben Jones"" OR Directed_by = ""Brandon Vietti"";",What are the titles of all cartoons directed by Ben Jones or Brandon Vietti?,0,0,0,0
+"SELECT count(DISTINCT series_name) ,  count(DISTINCT content) FROM TV_Channel;",List the number of different series names and contents in the TV Channel table.,0,0,0,0
+"SELECT count(DISTINCT series_name) ,  count(DISTINCT content) FROM TV_Channel;",How many different series and contents are listed in the TV Channel table?,0,0,0,0
+"SELECT Content FROM TV_Channel WHERE series_name = ""Sky Radio"";","What is the content of TV Channel with serial name ""Sky Radio""?",0,0,0,0
+"SELECT Content FROM TV_Channel WHERE series_name = ""Sky Radio"";",What is the content of the series Sky Radio?,0,0,0,0
+"SELECT Package_Option FROM TV_Channel WHERE series_name = ""Sky Radio"";","What is the Package Option of TV Channel with serial name ""Sky Radio""?",0,0,0,0
+"SELECT Package_Option FROM TV_Channel WHERE series_name = ""Sky Radio"";",What are the Package Options of the TV Channels whose series names are Sky Radio?,0,0,0,0
+"SELECT count(*) FROM TV_Channel WHERE LANGUAGE = ""English"";",How many TV Channel using language English?,0,0,0,0
+"SELECT count(*) FROM TV_Channel WHERE LANGUAGE = ""English"";",How many TV Channels use the English language?,0,0,0,0
+SELECT Episode FROM TV_series ORDER BY rating,List the Episode of all TV series sorted by rating.,0,0,0,0
+SELECT Episode FROM TV_series ORDER BY rating,What are all of the episodes ordered by ratings?,0,0,0,0
+"SELECT Episode ,  Rating FROM TV_series ORDER BY Rating DESC LIMIT 3;",List top 3 highest Rating  TV series. List the TV series's Episode and Rating.,0,0,0,0
+"SELECT Episode ,  Rating FROM TV_series ORDER BY Rating DESC LIMIT 3;",What are 3 most highly rated episodes in the TV series table and what were those ratings?,0,0,0,0
+"SELECT max(SHARE) , min(SHARE) FROM TV_series;",What is minimum and maximum share of TV series?,0,0,0,0
+"SELECT max(SHARE) , min(SHARE) FROM TV_series;",What is the maximum and minimum share for the TV series?,0,0,0,0
+"SELECT Air_Date FROM TV_series WHERE Episode = ""A Love of a Lifetime"";","What is the air date of TV series with Episode ""A Love of a Lifetime""?",0,0,0,0
+"SELECT Air_Date FROM TV_series WHERE Episode = ""A Love of a Lifetime"";","When did the episode ""A Love of a Lifetime"" air?",0,0,0,0
+"SELECT Weekly_Rank FROM TV_series WHERE Episode = ""A Love of a Lifetime"";","What is Weekly Rank of TV series with Episode ""A Love of a Lifetime""?",0,0,0,0
+"SELECT Weekly_Rank FROM TV_series WHERE Episode = ""A Love of a Lifetime"";","What is the weekly rank for the episode ""A Love of a Lifetime""?",0,0,0,0
+"select production_code ,  channel from cartoon order by original_air_date desc limit 1",Find the production code and channel of the most recently aired cartoon .,0,0,0,0
+"select production_code ,  channel from cartoon order by original_air_date desc limit 1",What is the produdction code and channel of the most recent cartoon ?,0,0,0,0
+"SELECT package_option ,  series_name FROM TV_Channel WHERE hight_definition_TV  =  ""yes""",Find the package choice and series name of the TV channel that has high definition TV.,0,0,0,0
+"SELECT package_option ,  series_name FROM TV_Channel WHERE hight_definition_TV  =  ""yes""",What are the package options and the name of the series for the TV Channel that supports high definition TV?,0,0,0,0
+"SELECT Pixel_aspect_ratio_PAR ,  country FROM tv_channel WHERE LANGUAGE != 'English'",find the pixel aspect ratio and nation of the tv channels that do not use English.,0,0,0,0
+"SELECT Pixel_aspect_ratio_PAR ,  country FROM tv_channel WHERE LANGUAGE != 'English'",What is the pixel aspect ratio and country of origin for all TV channels that do not use English?,0,0,0,0
+SELECT count(*) FROM poker_player,How many poker players are there?,0,0,0,0
+SELECT count(*) FROM poker_player,Count the number of poker players.,0,0,0,0
+SELECT Earnings FROM poker_player ORDER BY Earnings DESC,List the earnings of poker players in descending order.,0,0,0,0
+SELECT Earnings FROM poker_player ORDER BY Earnings DESC,"What are the earnings of poker players, ordered descending by value?",0,0,0,0
+"SELECT Final_Table_Made ,  Best_Finish FROM poker_player",List the final tables made and the best finishes of poker players.,0,0,0,0
+"SELECT Final_Table_Made ,  Best_Finish FROM poker_player",What are the final tables made and best finishes for all poker players?,0,0,0,0
+SELECT avg(Earnings) FROM poker_player,What is the average earnings of poker players?,0,0,0,0
+SELECT avg(Earnings) FROM poker_player,Return the average earnings across all poker players.,0,0,0,0
+SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1,What is the money rank of the poker player with the highest earnings?,0,0,0,0
+SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1,Return the money rank of the player with the greatest earnings.,0,0,0,0
+SELECT max(Final_Table_Made) FROM poker_player WHERE Earnings  <  200000,What is the maximum number of final tables made among poker players with earnings less than 200000?,0,0,0,0
+SELECT max(Final_Table_Made) FROM poker_player WHERE Earnings  <  200000,Return the maximum final tables made across all poker players who have earnings below 200000.,0,0,0,0
+"SELECT Name ,  Birth_Date FROM people ORDER BY Name ASC",List the names and birth dates of people in ascending alphabetical order of name.,0,0,0,0
+"SELECT Name ,  Birth_Date FROM people ORDER BY Name ASC","What are the names and birth dates of people, ordered by their names in alphabetical order?",0,0,0,0
+"SELECT Name FROM people WHERE Nationality != ""Russia""","Show names of people whose nationality is not ""Russia"".",0,0,0,0
+"SELECT Name FROM people WHERE Nationality != ""Russia""",What are the names of people who are not from Russia?,0,0,0,0
+SELECT count(DISTINCT Nationality) FROM people,How many distinct nationalities are there?,0,0,0,0
+SELECT count(DISTINCT Nationality) FROM people,Count the number of different nationalities.,0,0,0,0
+SELECT count(*) FROM area_code_state,How many states are there?,0,0,0,0
+"SELECT contestant_number ,  contestant_name FROM contestants ORDER BY contestant_name DESC","List the contestant numbers and names, ordered by contestant name descending.",0,0,0,0
+"SELECT vote_id ,  phone_number ,  state FROM votes","List the vote ids, phone numbers and states of all votes.",0,0,0,0
+"SELECT max(area_code) ,  min(area_code) FROM area_code_state",What are the maximum and minimum values of area codes?,0,0,0,0
+SELECT max(created) FROM votes WHERE state  =  'CA',What is last date created of votes from the state 'CA'?,0,0,0,0
+SELECT contestant_name FROM contestants WHERE contestant_name != 'Jessie Alloway',What are the names of the contestants whose names are not 'Jessie Alloway',0,0,0,0
+"SELECT DISTINCT state ,  created FROM votes",What are the distinct states and create time of all votes?,0,0,0,0
+SELECT count(*) FROM votes WHERE state  =  'NY' OR state  =  'CA',What are the number of votes from state 'NY' or 'CA'?,0,0,0,0
+"select contestant_name from contestants where contestant_name like ""%al%""",Return the names of the contestants whose names contain the substring 'Al' .,0,0,0,0
+SELECT Name FROM country WHERE IndepYear  >  1950,What are the names of all the countries that became independent after 1950?,0,0,0,0
+SELECT Name FROM country WHERE IndepYear  >  1950,Give the names of the nations that were founded after 1950.,0,0,0,0
+"SELECT count(*) FROM country WHERE GovernmentForm  =  ""Republic""",How many countries have a republic as their form of government?,0,0,0,0
+"SELECT count(*) FROM country WHERE GovernmentForm  =  ""Republic""",How many countries have governments that are republics?,0,0,0,0
+"SELECT sum(SurfaceArea) FROM country WHERE Region  =  ""Caribbean""",What is the total surface area of the countries in the Caribbean region?,0,0,0,0
+"SELECT sum(SurfaceArea) FROM country WHERE Region  =  ""Caribbean""",How much surface area do the countires in the Carribean cover together?,0,0,0,0
+"SELECT Continent FROM country WHERE Name  =  ""Anguilla""",Which continent is Anguilla in?,0,0,0,0
+"SELECT Continent FROM country WHERE Name  =  ""Anguilla""",What is the continent name which Anguilla belongs to?,0,0,0,0
+"SELECT Population ,  LifeExpectancy FROM country WHERE Name  =  ""Brazil""",What are the population and life expectancies in Brazil?,0,0,0,0
+"SELECT Population ,  LifeExpectancy FROM country WHERE Name  =  ""Brazil""",Give me Brazil’s population and life expectancies.,0,0,0,0
+"SELECT Population ,  Region FROM country WHERE Name  =  ""Angola""",What are the region and population of Angola?,0,0,0,0
+"SELECT Population ,  Region FROM country WHERE Name  =  ""Angola""",What region does Angola belong to and what is its population?,0,0,0,0
+"SELECT avg(LifeExpectancy) FROM country WHERE Region  =  ""Central Africa""",What is the average expected life expectancy for countries in the region of Central Africa?,0,0,0,0
+"SELECT avg(LifeExpectancy) FROM country WHERE Region  =  ""Central Africa""",How long is the people’s average life expectancy in Central Africa?,0,0,0,0
+"SELECT Name FROM country WHERE Continent  =  ""Asia"" ORDER BY LifeExpectancy LIMIT 1",What is the name of country that has the shortest life expectancy in Asia?,0,0,0,0
+"SELECT Name FROM country WHERE Continent  =  ""Asia"" ORDER BY LifeExpectancy LIMIT 1",Give the name of the country in Asia with the lowest life expectancy.,0,0,0,0
+"SELECT sum(Population) ,  max(GNP) FROM country WHERE Continent  =  ""Asia""",What is the total population and maximum GNP in Asia?,0,0,0,0
+"SELECT sum(Population) ,  max(GNP) FROM country WHERE Continent  =  ""Asia""","How many people live in Asia, and what is the largest GNP among them?",0,0,0,0
+"SELECT avg(LifeExpectancy) FROM country WHERE Continent  =  ""Africa"" AND GovernmentForm  =  ""Republic""",What is the average life expectancy in African countries that are republics?,0,0,0,0
+"SELECT avg(LifeExpectancy) FROM country WHERE Continent  =  ""Africa"" AND GovernmentForm  =  ""Republic""",Give the average life expectancy for countries in Africa which are republics?,0,0,0,0
+"SELECT sum(SurfaceArea) FROM country WHERE Continent  =  ""Asia"" OR Continent  =  ""Europe""",What is the total surface area of the continents Asia and Europe?,0,0,0,0
+"SELECT sum(SurfaceArea) FROM country WHERE Continent  =  ""Asia"" OR Continent  =  ""Europe""",Give the total surface area covered by countries in Asia or Europe.,0,0,0,0
+"SELECT sum(Population) FROM city WHERE District  =  ""Gelderland""",How many people live in Gelderland district?,0,0,0,0
+"SELECT sum(Population) FROM city WHERE District  =  ""Gelderland""",What is the total population of Gelderland district?,0,0,0,0
+"SELECT avg(GNP) ,  sum(population) FROM country WHERE GovernmentForm  =  ""US Territory""",What is the average GNP and total population in all nations whose government is US territory?,0,0,0,0
+"SELECT avg(GNP) ,  sum(population) FROM country WHERE GovernmentForm  =  ""US Territory""",Give the mean GNP and total population of nations which are considered US territory.,0,0,0,0
+SELECT count(DISTINCT LANGUAGE) FROM countrylanguage,How many unique languages are spoken in the world?,0,0,0,0
+SELECT count(DISTINCT LANGUAGE) FROM countrylanguage,What is the number of distinct languages used around the world?,0,0,0,0
+"SELECT count(DISTINCT GovernmentForm) FROM country WHERE Continent  =  ""Africa""",How many type of governments are in Africa?,0,0,0,0
+"SELECT count(DISTINCT GovernmentForm) FROM country WHERE Continent  =  ""Africa""",How many different forms of governments are there in Africa?,0,0,0,0
+"SELECT Name ,  Population ,  LifeExpectancy FROM country WHERE Continent  =  ""Asia"" ORDER BY SurfaceArea DESC LIMIT 1","Find the name, population and expected life length of asian country with the largest area?",0,0,0,0
+"SELECT Name ,  Population ,  LifeExpectancy FROM country WHERE Continent  =  ""Asia"" ORDER BY SurfaceArea DESC LIMIT 1","What are the name, population, and life expectancy of the largest Asian country by land?",0,0,0,0
+"SELECT DISTINCT CountryCode FROM countrylanguage WHERE LANGUAGE != ""English""",What are the country codes of countries where people use languages other than English?,0,0,0,0
+"SELECT DISTINCT CountryCode FROM countrylanguage WHERE LANGUAGE != ""English""",Give the country codes for countries in which people speak langauges that are not English.,0,0,0,0
+"SELECT Name ,  SurfaceArea ,  IndepYear FROM country ORDER BY Population LIMIT 1","What are the name, independence year, and surface area of the country with the smallest population?",0,0,0,0
+"SELECT Name ,  SurfaceArea ,  IndepYear FROM country ORDER BY Population LIMIT 1","Give the name, year of independence, and surface area of the country that has the lowest population.",0,0,0,0
+"SELECT Name ,  population ,  HeadOfState FROM country ORDER BY SurfaceArea DESC LIMIT 1","What are the population, name and leader of the country with the largest area?",0,0,0,0
+"SELECT Name ,  population ,  HeadOfState FROM country ORDER BY SurfaceArea DESC LIMIT 1","Give the name, population, and head of state for the country that has the largest area.",0,0,0,0
+"SELECT Name ,  SurfaceArea FROM country ORDER BY SurfaceArea DESC LIMIT 5",What are the names and areas of countries with the top 5 largest area?,0,0,0,0
+"SELECT Name ,  SurfaceArea FROM country ORDER BY SurfaceArea DESC LIMIT 5",Return the names and surface areas of the 5 largest countries.,0,0,0,0
+SELECT Name FROM country ORDER BY Population DESC LIMIT 3,What are names of countries with the top 3 largest population?,0,0,0,0
+SELECT Name FROM country ORDER BY Population DESC LIMIT 3,Return the names of the 3 most populated countries.,0,0,0,0
+SELECT Name FROM country ORDER BY Population ASC LIMIT 3,What are the names of the nations with the 3 lowest populations?,0,0,0,0
+SELECT Name FROM country ORDER BY Population ASC LIMIT 3,Return the names of the 3 countries with the fewest people.,0,0,0,0
+"SELECT count(*) FROM country WHERE continent  =  ""Asia""",how many countries are in Asia?,0,0,0,0
+"SELECT count(*) FROM country WHERE continent  =  ""Asia""",Count the number of countries in Asia.,0,0,0,0
+"SELECT Name FROM country WHERE continent  =  ""Europe"" AND Population  =  ""80000""",What are the names of the countries that are in the continent of Europe and have a population of 80000?,0,0,0,0
+"SELECT Name FROM country WHERE continent  =  ""Europe"" AND Population  =  ""80000""",Give the names of countries that are in Europe and have a population equal to 80000.,0,0,0,0
+"select sum(population) ,  avg(surfacearea) from country where continent  =  ""north america"" and surfacearea  >  3000",What is the total population and average area of countries in the continent of North America whose area is bigger than 3000 ?,0,0,0,0
+"select sum(population) ,  avg(surfacearea) from country where continent  =  ""north america"" and surfacearea  >  3000",Give the total population and average surface area corresponding to countries in North America that have a surface area greater than 3000 .,0,0,0,0
+SELECT name FROM city WHERE Population BETWEEN 160000 AND 900000,What are the cities whose population is between 160000 and 900000?,0,0,0,0
+select name from city where population between 160000 and 900000,Return the names of cities that have a population between 160000 and 900000 .,0,0,0,0
+SELECT count(*) FROM conductor,How many conductors are there?,0,0,0,0
+SELECT count(*) FROM conductor,Count the number of conductors.,0,0,0,0
+SELECT Name FROM conductor ORDER BY Age ASC,List the names of conductors in ascending order of age.,0,0,0,0
+SELECT Name FROM conductor ORDER BY Age ASC,"What are the names of conductors, ordered by age?",0,0,0,0
+SELECT Name FROM conductor WHERE Nationality != 'USA',"What are the names of conductors whose nationalities are not ""USA""?",0,0,0,0
+SELECT Name FROM conductor WHERE Nationality != 'USA',"Return the names of conductors that do not have the nationality ""USA"".",0,0,0,0
+SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded DESC,What are the record companies of orchestras in descending order of years in which they were founded?,0,0,0,0
+SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded DESC,"Return the record companies of orchestras, sorted descending by the years in which they were founded.",0,0,0,0
+SELECT avg(Attendance) FROM SHOW,What is the average attendance of shows?,0,0,0,0
+SELECT avg(Attendance) FROM SHOW,Return the average attendance across all shows.,0,0,0,0
+"SELECT max(SHARE) ,  min(SHARE) FROM performance WHERE TYPE != ""Live final""","What are the maximum and minimum share of performances whose type is not ""Live final"".",0,0,0,0
+"SELECT max(SHARE) ,  min(SHARE) FROM performance WHERE TYPE != ""Live final""","Return the maximum and minimum shares for performances that do not have the type ""Live final"".",0,0,0,0
+SELECT count(DISTINCT Nationality) FROM conductor,How many different nationalities do conductors have?,0,0,0,0
+SELECT count(DISTINCT Nationality) FROM conductor,Count the number of different nationalities of conductors.,0,0,0,0
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC,List names of conductors in descending order of years of work.,0,0,0,0
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC,"What are the names of conductors, sorted descending by the number of years they have worked?",0,0,0,0
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC LIMIT 1,List the name of the conductor with the most years of work.,0,0,0,0
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC LIMIT 1,What is the name of the conductor who has worked the greatest number of years?,0,0,0,0
+"SELECT COUNT(*) FROM orchestra WHERE Major_Record_Format  =  ""CD"" OR Major_Record_Format  =  ""DVD""","Find the number of orchestras whose record format is ""CD"" or ""DVD"".",0,0,0,0
+"SELECT COUNT(*) FROM orchestra WHERE Major_Record_Format  =  ""CD"" OR Major_Record_Format  =  ""DVD""",Count the number of orchestras that have CD or DVD as their record format.,0,0,0,0
+SELECT count(*) FROM Highschooler,How many high schoolers are there?,0,0,0,0
+SELECT count(*) FROM Highschooler,Count the number of high schoolers.,0,0,0,0
+"SELECT name ,  grade FROM Highschooler",Show the names and grades of each high schooler.,0,0,0,0
+"SELECT name ,  grade FROM Highschooler",What are the names and grades for each high schooler?,0,0,0,0
+SELECT grade FROM Highschooler,Show all the grades of the high schoolers.,0,0,0,0
+SELECT grade FROM Highschooler,What is the grade of each high schooler?,0,0,0,0
+"SELECT grade FROM Highschooler WHERE name  =  ""Kyle""",What grade is Kyle in?,0,0,0,0
+"SELECT grade FROM Highschooler WHERE name  =  ""Kyle""",Return the grade for the high schooler named Kyle.,0,0,0,0
+SELECT name FROM Highschooler WHERE grade  =  10,Show the names of all high schoolers in grade 10.,0,0,0,0
+SELECT name FROM Highschooler WHERE grade  =  10,What are the names of all high schoolers in grade 10?,0,0,0,0
+"SELECT ID FROM Highschooler WHERE name  =  ""Kyle""",Show the ID of the high schooler named Kyle.,0,0,0,0
+"SELECT ID FROM Highschooler WHERE name  =  ""Kyle""",What is Kyle's id?,0,0,0,0
+SELECT count(*) FROM Highschooler WHERE grade  =  9 OR grade  =  10,How many high schoolers are there in grade 9 or 10?,0,0,0,0
+SELECT count(*) FROM Highschooler WHERE grade  =  9 OR grade  =  10,Count the number of high schoolers in grades 9 or 10.,0,0,0,0
+SELECT email_address FROM Professionals WHERE state  =  'Hawaii' OR state  =  'Wisconsin',List the emails of the professionals who live in the state of Hawaii or the state of Wisconsin.,0,0,0,0
+SELECT email_address FROM Professionals WHERE state  =  'Hawaii' OR state  =  'Wisconsin',What are the emails of the professionals living in either the state of Hawaii or the state of Wisconsin?,0,0,0,0
+"SELECT date_arrived ,  date_departed FROM Dogs",What are the arriving date and the departing date of all the dogs?,0,0,0,0
+"SELECT date_arrived ,  date_departed FROM Dogs",List the arrival date and the departure date for all the dogs.,0,0,0,0
+SELECT count(DISTINCT dog_id) FROM Treatments,How many dogs went through any treatments?,0,0,0,0
+SELECT count(DISTINCT dog_id) FROM Treatments,Count the number of dogs that went through a treatment.,0,0,0,0
+SELECT count(DISTINCT professional_id) FROM Treatments,How many professionals have performed any treatment to dogs?,0,0,0,0
+SELECT count(DISTINCT professional_id) FROM Treatments,Find the number of professionals who have ever treated dogs.,0,0,0,0
+"SELECT role_code ,  street ,  city ,  state FROM professionals WHERE city LIKE '%West%'","Which professionals live in a city containing the substring 'West'? List his or her role, street, city and state.",0,0,0,0
+"SELECT role_code ,  street ,  city ,  state FROM professionals WHERE city LIKE '%West%'","Find the role, street, city and state of the professionals living in a city that contains the substring 'West'.",0,0,0,0
+"SELECT first_name ,  last_name ,  email_address FROM Owners WHERE state LIKE '%North%'","Which owners live in the state whose name contains the substring 'North'? List his first name, last name and email.",0,0,0,0
+"SELECT first_name ,  last_name ,  email_address FROM Owners WHERE state LIKE '%North%'","Return the first name, last name and email of the owners living in a state whose name contains the substring 'North'.",0,0,0,0
+SELECT cost_of_treatment FROM Treatments ORDER BY date_of_treatment DESC LIMIT 1,How much does the most recent treatment cost?,0,0,0,0
+SELECT cost_of_treatment FROM Treatments ORDER BY date_of_treatment DESC LIMIT 1,Show me the cost of the most recently performed treatment.,0,0,0,0
+"SELECT name ,  age ,  weight FROM Dogs WHERE abandoned_yn  =  1","List the dog name, age and weight of the dogs who have been abandoned? 1 stands for yes, and 0 stands for no.",0,0,0,0
+"SELECT name ,  age ,  weight FROM Dogs WHERE abandoned_yn  =  1","What are the dog name, age and weight of the dogs that were abandoned? Note that 1 stands for yes, and 0 stands for no in the tables.",0,0,0,0
+SELECT avg(age) FROM Dogs,What is the average age of all the dogs?,0,0,0,0
+SELECT avg(age) FROM Dogs,Compute the average age of all the dogs.,0,0,0,0
+SELECT max(age) FROM Dogs,What is the age of the oldest dog?,0,0,0,0
+SELECT max(age) FROM Dogs,Tell me the age of the oldest dog.,0,0,0,0
+"SELECT charge_type ,  charge_amount FROM Charges",How much does each charge type costs? List both charge type and amount.,0,0,0,0
+"SELECT charge_type ,  charge_amount FROM Charges",List each charge type and its amount.,0,0,0,0
+SELECT max(charge_amount) FROM Charges,How much does the most expensive charge type costs?,0,0,0,0
+SELECT max(charge_amount) FROM Charges,What is the charge amount of the most expensive charge type?,0,0,0,0
+"SELECT email_address ,  cell_number ,  home_phone FROM professionals","List the email, cell phone and home phone of all the professionals.",0,0,0,0
+"SELECT email_address ,  cell_number ,  home_phone FROM professionals","What are the email, cell phone and home phone of each professional?",0,0,0,0
+"SELECT DISTINCT breed_code ,  size_code FROM dogs",What are all the possible breed type and size type combinations?,0,0,0,0
+"SELECT DISTINCT breed_code ,  size_code FROM dogs",Find the distinct breed type and size type combinations for dogs.,0,0,0,0
+SELECT count(*) FROM singer,How many singers are there?,0,0,0,0
+SELECT count(*) FROM singer,What is the count of singers?,0,0,0,0
+SELECT Name FROM singer ORDER BY Net_Worth_Millions ASC,List the name of singers in ascending order of net worth.,0,0,0,0
+SELECT Name FROM singer ORDER BY Net_Worth_Millions ASC,What are the names of singers ordered by ascending net worth?,0,0,0,0
+"SELECT Birth_Year ,  Citizenship FROM singer",What are the birth year and citizenship of singers?,0,0,0,0
+"SELECT Birth_Year ,  Citizenship FROM singer",What are the birth years and citizenships of the singers?,0,0,0,0
+"SELECT Name FROM singer WHERE Citizenship != ""France""","List the name of singers whose citizenship is not ""France"".",0,0,0,0
+"SELECT Name FROM singer WHERE Citizenship != ""France""",What are the names of the singers who are not French citizens?,0,0,0,0
+SELECT Name FROM singer WHERE Birth_Year  =  1948 OR Birth_Year  =  1949,Show the name of singers whose birth year is either 1948 or 1949?,0,0,0,0
+SELECT Name FROM singer WHERE Birth_Year  =  1948 OR Birth_Year  =  1949,What are the names of the singers whose birth years are either 1948 or 1949?,0,0,0,0
+SELECT Name FROM singer ORDER BY Net_Worth_Millions DESC LIMIT 1,What is the name of the singer with the largest net worth?,0,0,0,0
+SELECT Name FROM singer ORDER BY Net_Worth_Millions DESC LIMIT 1,What is the name of the singer who is worth the most?,0,0,0,0
+SELECT count(*) FROM Other_Available_Features,How many available features are there in total?,0,0,0,0
