@@ -1,6 +1,21 @@
-scikit-learn
-sqlglot
+# Core modeling
 torch
 transformers
+datasets
+accelerate
+
+# Data + analysis
+pandas
+numpy
+scikit-learn
 tqdm
+matplotlib
+
+# Evaluation metrics
 sacrebleu
+
+# Experimental SQL parsing support
+sqlglot
+
+# Notebook workflow
+jupyter

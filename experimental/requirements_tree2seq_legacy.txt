@@ -1,0 +1,6 @@
+scikit-learn
+sqlglot
+torch
+transformers
+tqdm
+sacrebleu
